@@ -1,1 +1,1 @@
-GDAL instalation
+GDAL installation
