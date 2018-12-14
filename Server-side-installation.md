@@ -20,7 +20,7 @@
   
  `sudo apt install gdal-bin python-gdal python3-gdal`
   
- `pip3 install GDAL' # in for verify or in case of virtualenv used
+ `pip3 install GDAL' # for verify or in case of virtualenv used
 
 ### Install Postgresql 11 with postgis
  
